@@ -866,3 +866,7 @@ body.auth-booting #appShell{visibility:hidden}
 .row[data-project-type="turn"]::before{background:#2b7ac4}
 .row[data-project-type="listing"]::before{background:#22a65a}
 .row[data-project-type].open::before{top:24px;height:44px}
+
+/* v156: subtle key identifier beside TAG in key inventory rows */
+.key-tag-label{display:inline-flex;align-items:center;gap:5px;vertical-align:middle;white-space:nowrap}
+.key-tag-icon{width:14px;height:14px;color:#176d9d;flex:none}
