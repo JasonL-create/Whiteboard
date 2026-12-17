@@ -75,7 +75,7 @@ function operationalStatusHTML(x){
  }
  const hasTurnHistory=!!(x.sourceTurnId||x.sourceKeysReturned);
  const pmi=get(x,'PMI');
- if(hasTurnHistory||x.completed||pmi)return `<div class="status-field operational-status"><div class="value status-primary">TURN COMPLETED</div></div>`;
+ if(hasTurnHistory||x.completed||pmi)return `<div class="status-field operational-status"><div class="status-detail" style="color:var(--muted)!important;margin-top:0!important">Turn Completed</div></div>`;
  return '<div></div>';
 }
 function turnStatusHTML(x){return operationalStatusHTML(x)}
